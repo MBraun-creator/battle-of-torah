@@ -1,5 +1,10 @@
 # Release history
 
+## V73 — Public release (2026-12-23)
+- Added aggregate online gameplay analytics through the CHINUCH Intelligence GoatCounter account; no student names, question text, team names or report contents are sent.
+- Offline and beta editions do not transmit gameplay analytics. Core gameplay and existing local classroom storage remain unchanged.
+- V72 retained in Git history, the reserve/v72-public branch and its versioned offline archive.
+
 ## V72 — First official public release (2026-12-22)
 - Promoted classroom-tested V71 to the permanent public URL, following the developer’s decision to continue sequential numbering rather than start at V1.0.
 - No gameplay changes from V71. Versioned offline HTML contains all original default media and tutorial.
